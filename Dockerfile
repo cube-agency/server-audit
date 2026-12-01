@@ -1,4 +1,4 @@
-FROM anchore/grype:v0.121.0 AS grype
+FROM anchore/grype:v0.122.1 AS grype
 
 FROM alpine:3.24
 RUN apk upgrade --no-cache && \
