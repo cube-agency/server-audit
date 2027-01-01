@@ -1,6 +1,6 @@
 FROM anchore/grype:v0.121.0 AS grype
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk upgrade --no-cache && \
     apk add --no-cache \
     bash \
